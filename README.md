@@ -1,2 +1,2 @@
-# Website
-Maison Soles Store
+# Maison Soles
+Website
